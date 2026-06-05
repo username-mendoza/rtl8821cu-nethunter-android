@@ -1,0 +1,6 @@
+id=rtl8821cu_driver
+name=RTL8821CU WiFi Driver
+version=v1.0
+versionCode=1
+author=username-mendoza
+description=RTL8811CU/RTL8821CU USB WiFi driver for Kali NetHunter. Creates wlan1 for monitor mode.
